@@ -1,11 +1,12 @@
 # jimpayne1/tap
 
-Homebrew tap for [Crunchpad](https://github.com/jimpayne1/crunchpad), a
-high-precision macOS calculator built on the SpeedCrunch engine.
+This tap no longer has any casks. The free Crunchpad calculator it installed
+has been retired; its source is archived at
+[jimpayne1/crunchpad](https://github.com/jimpayne1/crunchpad).
+
+If you installed it from here, the app keeps working. To remove it:
 
 ```sh
-brew install --cask jimpayne1/tap/crunchpad
+brew uninstall --cask crunchpad
+brew untap jimpayne1/tap
 ```
-
-Upgrades come through `brew upgrade --cask crunchpad`. The cask is updated
-automatically by Crunchpad's `macos/release.sh --publish`.
